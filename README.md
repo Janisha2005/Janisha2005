@@ -37,10 +37,10 @@ A machine-learning application that estimates customer churn probability and con
 
 [Repository](https://github.com/Janisha2005/Predictive-Modeling-And-Risk-Scoring-For-Bank-Customer-Churn)
 
-### Stock Price Prediction Using LSTM and Reinforcement Learning
-An AAPL time-series forecasting and simulated trading project combining an LSTM forecasting model with a PPO agent for Buy/Hold/Sell actions. The Streamlit application uses saved model artefacts that still need to be added to the repository for a fresh-clone run.
+### Customer Segmentation and Product Recommendation
+A customer analytics project combining RFM feature engineering, KMeans customer segmentation, and KNN-based similarity recommendations using e-commerce transaction data.
 
-[Repository](https://github.com/Janisha2005/STOCK_PRICE_PREDICTION_USING_LSTM_AND_RL)
+[Repository](https://github.com/Janisha2005/Customer_Segmentation_And_Recommendation_Using_KNN)
 
 ### CO₂ Emission Prediction
 A Polynomial Regression project using vehicle engine and fuel-consumption features, implemented as a Streamlit prediction application. The repository reports an R² score of approximately 0.8885.
