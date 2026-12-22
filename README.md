@@ -1,19 +1,23 @@
-# Janisha S | Data Science, Machine Learning & Software Projects
+# Janisha S | Data Science, Analytics & Python Development
 
-M.Sc. Applied Data Science student building practical data products across Python, SQL, analytics, machine learning, and web applications.
+M.Sc. Applied Data Science student building practical solutions with Python, SQL, Power BI, Excel, and machine learning.
 
 [Portfolio](https://janisha2005.github.io/Janisha-S-Portfolio/) · [LinkedIn](https://www.linkedin.com/in/s-janisha) · [GitHub](https://github.com/Janisha2005)
 
-## About
+## What I work on
 
-I am a final-year M.Sc. Applied Data Science student at SRM Institute of Science and Technology. My project work spans data analysis, predictive modelling, model evaluation, explainability, optimisation, and application development.
+I build data analysis workflows, reporting solutions, predictive modelling prototypes, and lightweight data applications. My work focuses on making data easier to understand and use for practical decisions.
 
-I am interested in entry-level opportunities and clearly scoped freelance projects in:
-- Data analysis, reporting, and dashboards
-- Python automation and data processing
-- Machine learning model development and evaluation
-- SQL and Power BI reporting
-- Streamlit applications and API-backed web products
+### Services and project work
+
+- **Data cleaning and analysis:** data quality checks, exploratory analysis, summary reports, and visualisations using Python and Pandas.
+- **Excel and Power BI reporting:** structured reports, KPI dashboards, data preparation, and recurring reporting workflows.
+- **SQL and reporting:** joins, aggregations, data extraction, and analysis-ready query outputs.
+- **Python automation:** repetitive data-processing tasks, file handling, and small workflow automations.
+- **Machine learning prototypes:** baseline classification and regression models, feature preparation, model evaluation, and clear documentation.
+- **Streamlit data applications:** interactive interfaces for exploring datasets and presenting model outputs.
+
+For each project, I aim to agree on the scope, input data, expected deliverables, and validation criteria before implementation. I do not present prototypes as production systems without the necessary testing and deployment work.
 
 ## Technical Skills
 
@@ -57,6 +61,11 @@ A Logistic Regression classification workflow using GridSearchCV, L1 regularisat
 
 [Repository](https://github.com/Janisha2005/Customer_Churn_Prediction_Using_Logistic_Regression)
 
+### PulseCare Hospital Management System
+A full-stack hospital operations prototype built with Java 21, Spring Boot, React, and MySQL. It covers role-based access, patient and appointment workflows, OPD/IPD, electronic health records, pharmacy/inventory, billing, and analytics. The repository documents synthetic demo data and local setup; it is not presented as a production clinical system.
+
+[Repository](https://github.com/Janisha2005/HospitalPatientManagementSystem)
+
 ## Experience
 
 - **Unified Mentor — Data Science Intern:** worked on bank churn analysis and factory optimisation.
@@ -71,10 +80,12 @@ For exact project scope, dates, and responsibilities, refer to my resume and por
 **M.Sc. Applied Data Science** — SRM Institute of Science and Technology, 2025–2027  
 **BCA, Computer Applications** — Apollo Arts & Science College, 2022–2025
 
-## Contact
+## Contact and collaboration
+
+I am open to entry-level opportunities, internships, and clearly scoped freelance projects in data analysis, Python, SQL, dashboards, machine learning prototypes, and Streamlit applications.
 
 - LinkedIn: https://www.linkedin.com/in/s-janisha
 - Portfolio: https://janisha2005.github.io/Janisha-S-Portfolio/
 - GitHub: https://github.com/Janisha2005
 
-Open to relevant entry-level roles, internships, and project-based work in data analysis, Python, SQL, dashboards, machine learning, and web applications.
+For a project enquiry, message me on LinkedIn with the problem, sample data (if shareable), expected output, and timeline.
