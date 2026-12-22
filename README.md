@@ -61,6 +61,11 @@ A Logistic Regression classification workflow using GridSearchCV, L1 regularisat
 
 [Repository](https://github.com/Janisha2005/Customer_Churn_Prediction_Using_Logistic_Regression)
 
+### PulseCare Hospital Management System
+A full-stack hospital operations prototype built with Java 21, Spring Boot, React, and MySQL. It covers role-based access, patient and appointment workflows, OPD/IPD, electronic health records, pharmacy/inventory, billing, and analytics. The repository documents synthetic demo data and local setup; it is not presented as a production clinical system.
+
+[Repository](https://github.com/Janisha2005/HospitalPatientManagementSystem)
+
 ## Experience
 
 - **Unified Mentor — Data Science Intern:** worked on bank churn analysis and factory optimisation.
