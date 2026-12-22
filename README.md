@@ -37,6 +37,12 @@ A machine-learning application that estimates customer churn probability and con
 
 [Repository](https://github.com/Janisha2005/Predictive-Modeling-And-Risk-Scoring-For-Bank-Customer-Churn)
 
+### PulseCare Hospital Management System
+
+A full-stack hospital operations system built with Java 21, Spring Boot, React, and MySQL. It covers patient and doctor management, appointments, electronic health records, laboratory and radiology workflows, inpatient and bed management, pharmacy inventory, billing, and analytics. The repository documents JWT authentication, role-based access control, automated backend tests, and a production frontend build.
+
+[Repository](https://github.com/Janisha2005/HospitalPatientManagementSystem)
+
 ### Customer Segmentation and Product Recommendation
 A customer analytics project combining RFM feature engineering, KMeans customer segmentation, and KNN-based similarity recommendations using e-commerce transaction data.
 
