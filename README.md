@@ -1,5 +1,14 @@
 # Janisha S | Data Science, Machine Learning & Software Projects
 
+<p align="left">
+  <a href="https://janisha2005.github.io/Janisha-S-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/s-janisha"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <img src="https://img.shields.io/badge/Python-Projects-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/SQL-Analytics-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL">
+  <img src="https://img.shields.io/badge/Machine_Learning-Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Machine Learning">
+</p>
+
+
 M.Sc. Applied Data Science student building practical data products across Python, SQL, analytics, machine learning, and web applications.
 
 [Portfolio](https://janisha2005.github.io/Janisha-S-Portfolio/) · [LinkedIn](https://www.linkedin.com/in/s-janisha) · [GitHub](https://github.com/Janisha2005)
